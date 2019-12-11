@@ -55,16 +55,16 @@ A list of items will be represented as loot. Anything that can be dropped from y
 ## 10.) Boss Log Display Texture _(optional)_
 An image of your boss is automatically detected for the boss log. However, if the auto-generated image looks funny, is too big for the page, or just doesn't work at all, you may want to considering passing in your own png file. A string of the namespace path must be passed in. Ex. `"YOURMODNAME/NPCs/WolfBossLogReplacement"`.
 
-## 11.) Spawn Info
+## 11.) Spawn Info _(optional)_
 You may want to provide additional info to how your boss naturally spawns or the conditions that have to be met in order to fight it. Don't be afraid to make it long and descriptive.
 
-## 12.) Despawn Message
+## 12.) Despawn Message _(optional)_
 For even more feature support, consider making a despawn message for your boss when it defeats all players! This message only appears once a boss leaves after its killed all players.
 
-## 13.) Availability
+## 13.) Availability _(optional)_
 If you don't want to show a boss for whatever reason, make a Func<bool> of the conditions need to be met for this boss to be available.
 
-## 14.) Head Texture Icon
+## 14.) Head Texture Icon _(optional)_
 Boss Checklist attempts to find your boss's head texture. Although this argument is mostly used for event icons, as events do not have "head" textures, you can also use this argument to change a bosses head to an alternate phase/transformation or adjust it if need be.
 
 Here is a completed example of how to get your boss in the boss log:
