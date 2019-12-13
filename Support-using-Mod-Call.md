@@ -45,9 +45,7 @@ These `Mod.Call` patterns are from v0.2.1 and earlier and should be avoided. You
 
 ## 1.) Entry Type - `string`
 The first argument needed is what type of entry you are submitting.
-For bosses use **AddBoss** or **AddBossWithInfo**,
-for mini-bosses use **AddMiniBoss** or **AddMiniBossWithInfo**, and
-for events use **AddEvent** or **AddEventWithInfo**.
+For bosses use **AddBoss**, for mini-bosses use **AddMiniBoss**, and for events use **AddEvent**.
 
 ## 2.) Progression - `float`
 Next, determine how what part of the game you boss should be fought at and how difficult is it to fight. Is it pre-hardmode? Post-Plantera? You can use these numbers as reference to vanilla boss progression:
