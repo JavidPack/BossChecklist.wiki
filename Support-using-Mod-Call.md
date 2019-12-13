@@ -99,7 +99,7 @@ A list of items will be represented as loot. Anything that can be dropped from y
 An image of your boss is automatically detected for the boss log. However, if the auto-generated image looks funny, is too big for the page, or just doesn't work at all, you may want to considering passing in your own png file. A string of the namespace path must be passed in. Ex. `"YOURMODNAME/NPCs/WolfBossLogReplacement"`.
 
 ## 11.) Spawn Info _(optional)_ - `string`
-You may want to provide additional info to how your boss naturally spawns or the conditions that have to be met in order to fight it. Don't be afraid to make it long and descriptive. This can be a localization key if you support multiple languages.
+You may want to provide additional info to how your boss naturally spawns or the conditions that have to be met in order to fight it. Don't be afraid to make it long and descriptive. This can be a localization key if you support multiple languages. Feel free to use the chat tags system for color and items: [Chat Tags](http://terraria.gamepedia.com/Chat#Tags)
 
 ## 12.) Despawn Message _(optional)_ - `string`
 For even more feature support, consider making a despawn message for your boss when it defeats all players! This message only appears once a boss leaves after its killed all players. This can be a localization key if you support multiple languages. Use `{0}` in place of where you want the boss name to go.
