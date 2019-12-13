@@ -8,13 +8,13 @@ Some patterns have optional parameters, notated with `[parameter]`.
 ## Current
 These `Mod.Call` patterns are from v0.3 update.
 ### AddBoss
-`"AddBoss", float progression, int/List<int> BossNPCIDs, Mod mod, string bossName, Func<bool> downedBoss, int/List<int> SpawnItemIDs, int/List<int> CollectionItemIDs, int/List<int> LootItemIDs, [string texture], [string spawnInfo], [string despawnMessage], [Func<bool> bossAvailable], [string overrideHeadIconTexture]`      
+`"AddBoss", float progression, int/List<int> BossNPCIDs, Mod mod, string bossName, Func<bool> downedBoss, int/List<int> SpawnItemIDs, int/List<int> CollectionItemIDs, int/List<int> LootItemIDs, [string spawnInfo], [string despawnMessage], [string texture], [string overrideHeadIconTexture], [Func<bool> bossAvailable]`
 Adds a Boss to the listing. Read below for specifics on the parameters.
 ### AddMiniBoss
-`"AddMiniBoss", float progression, int/List<int> miniBossNPCIDs, Mod mod, string minibossName, Func<bool> downedMiniBoss, int/List<int> SpawnItemIDs, int/List<int> CollectionItemIDs, int/List<int> LootItemIDs, [string texture], [string spawnInfo], [string despawnMessage], [Func<bool> minibossAvailable], [string overrideHeadIconTexture]`    
+`"AddMiniBoss", float progression, int/List<int> miniBossNPCIDs, Mod mod, string minibossName, Func<bool> downedMiniBoss, int/List<int> SpawnItemIDs, int/List<int> CollectionItemIDs, int/List<int> LootItemIDs, [string spawnInfo], [string despawnMessage], [string texture], [string overrideHeadIconTexture], [Func<bool> miniBossAvailable]`
 Adds a MiniBoss to the listing. 
 ### AddEvent
-`"AddEvent", float progression, int/List<int> EventNPCIDs, Mod mod, string eventName, Func<bool> downedEvent, int/List<int> SpawnItemIDs, int/List<int> CollectionItemIDs, int/List<int> LootItemIDs, [string texture], [string spawnInfo], [string despawnMessage], [Func<bool> eventAvailable], [string overrideHeadIconTexture]`    
+`"AddEvent", float progression, int/List<int> EventNPCIDs, Mod mod, string eventName, Func<bool> downedEvent, int/List<int> SpawnItemIDs, int/List<int> CollectionItemIDs, int/List<int> LootItemIDs, [string spawnInfo], [string despawnMessage], [string texture], [string overrideHeadIconTexture], [Func<bool> eventAvailable]`
 Adds an Event to the listing. 
 ### AddToBossLoot
 `"AddToBossLoot", string modName, string bossName, List<int> itemIDs`    
@@ -95,20 +95,20 @@ A list of items will be represented as collectibles. Examples include Trophies, 
 ## 9.) Loot - `int` or `List<int>`
 A list of items will be represented as loot. Anything that can be dropped from your boss should be included in this list. DO NOT include any items from the collection.
 
-## 10.) Boss Log Display Texture _(optional)_ - `string`
-An image of your boss is automatically detected for the boss log. However, if the auto-generated image looks funny, is too big for the page, or just doesn't work at all, you may want to considering passing in your own png file. A string of the namespace path must be passed in. Ex. `"YOURMODNAME/NPCs/WolfBossLogReplacement"`.
-
-## 11.) Spawn Info _(optional)_ - `string`
+## 10.) Spawn Info _(optional)_ - `string`
 You may want to provide additional info to how your boss naturally spawns or the conditions that have to be met in order to fight it. Don't be afraid to make it long and descriptive. This can be a localization key if you support multiple languages. Feel free to use the chat tags system for color and items: [Chat Tags](http://terraria.gamepedia.com/Chat#Tags)
 
-## 12.) Despawn Message _(optional)_ - `string`
+## 11.) Despawn Message _(optional)_ - `string`
 For even more feature support, consider making a despawn message for your boss when it defeats all players! This message only appears once a boss leaves after its killed all players. This can be a localization key if you support multiple languages. Use `{0}` in place of where you want the boss name to go.
 
-## 13.) Availability _(optional)_ - `Func<bool>`
-If you don't want to show a boss for whatever reason, make a Func<bool> of the conditions need to be met for this boss to be available. This is useful for secret or surprise bosses, but be aware that users usually expect to be able to see all bosses in the listing, so use sparingly.
+## 12.) Boss Log Display Texture _(optional)_ - `string`
+An image of your boss is automatically detected for the boss log. However, if the auto-generated image looks funny, is too big for the page, or just doesn't work at all, you may want to considering passing in your own png file. A string of the namespace path must be passed in. Ex. `"YOURMODNAME/NPCs/WolfBossLogReplacement"`.
 
-## 14.) Head Texture Icon _(optional)_ - `string`
+## 13.) Head Texture Icon _(optional)_ - `string`
 Boss Checklist attempts to find your boss's head texture. Although this argument is mostly used for event icons, as events do not have "head" textures, you can also use this argument to change a bosses head to an alternate phase/transformation or adjust it if need be.
+
+## 14.) Availability _(optional)_ - `Func<bool>`
+If you don't want to show a boss for whatever reason, make a Func<bool> of the conditions need to be met for this boss to be available. This is useful for secret or surprise bosses, but be aware that users usually expect to be able to see all bosses in the listing, so use sparingly.
 
 # Localization
 One thing to note is that BossChecklist needs a language-agnostic identifier for modded boss names. In your Mod.Call code, don't pass in localized names for Boss Name. Boss Name needs to be consistent for cross mod compatibility and even multiplayer compatibility. Also try not to change the Boss Name too much as you update your mod, as users will lose their boss records if you change the Boss Name you provide to BossChecklist between versions. If your mod is localizing boss names, passing in `"$" + GetNPC("PuritySpirit").DisplayName.Key` or `"$Mods.ExampleMod.NPCName.PuritySpirit"` rather than `"Spirit of Purity"` will allow correct localized display names in the boss listing.
@@ -129,11 +129,11 @@ bossTracker.AddBoss(
 	ModContent.ItemType<Items.WolfSpawner>(),
 	new List<int> {ModContent.ItemType<Items.WolfTrophy>(), ModContent.ItemType<Items.WolfMask>()},
 	new List<int> {ModContent.ItemType<Items.WolfItem>(), ModContent.ItemType<Items.WolfItem2>()},
-	"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossTexture",
 	"Sometimes spawns at midnight",
 	"Big Bad Wolf has tainted the heros",
-	(Func<bool>)(() => WorldGen.crimson),
-	"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossHeadAlt"
+	"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossTexture",
+	"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossHeadAlt",
+	(Func<bool>)(() => WorldGen.crimson)
 }
 ```
 ### Localization Example
