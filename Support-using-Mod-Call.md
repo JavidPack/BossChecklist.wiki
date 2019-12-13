@@ -51,7 +51,7 @@ for events use **AddEvent** or **AddEventWithInfo**.
 
 ## 2.) Progression - `float`
 Next, determine how what part of the game you boss should be fought at and how difficult is it to fight. Is it pre-hardmode? Post-Plantera? You can use these numbers as reference to vanilla boss progression:
-```
+```cs
 KingSlime = 1f;
 EyeOfCthulhu = 2f;
 EaterOfWorlds = 3f;
@@ -70,7 +70,7 @@ Moonlord = 14f;
 
 ## 3.) Boss ID / List of IDs - `int` or `List<int>`
 Your boss's ID number(s) is needed. Use `ModContent.NPCType<>()` to submit your ID. If a boss has multiple segments, multiple transformations (into other NPCs), or you are submitting an event, use a List of integers.
-```
+```cs
 List<int> IDList = new List<int>(){
 	ModContent.NPCType<NPCs.ZombieWerewolf>(),
 	ModContent.NPCType<NPCs.ZombieVampire>()
@@ -118,7 +118,7 @@ Yet to be implemented.
 
 # Examples
 Here is a completed example of how to get your boss in the boss log:
-```
+```cs
 bossTracker.AddBoss(
 	"AddBoss",
 	1.5f,
