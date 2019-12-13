@@ -126,9 +126,9 @@ bossTracker.AddBoss(
 	this, // Mod
 	"Big Bad Wolf",
 	(Func<bool>)(() => ModdedWorld.downedWolfBoss),
-	ModContent.NPCType<Items.WolfSpawner>(),
-	new List<int> {ModContent.NPCType<Items.WolfTrophy>(), ModContent.NPCType<Items.WolfMask>()},
-	new List<int> {ModContent.NPCType<Items.WolfItem>(), ModContent.NPCType<Items.WolfItem2>()},
+	ModContent.ItemType<Items.WolfSpawner>(),
+	new List<int> {ModContent.ItemType<Items.WolfTrophy>(), ModContent.ItemType<Items.WolfMask>()},
+	new List<int> {ModContent.ItemType<Items.WolfItem>(), ModContent.ItemType<Items.WolfItem2>()},
 	"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossTexture",
 	"Sometimes spawns at midnight",
 	"Big Bad Wolf has tainted the heros",
