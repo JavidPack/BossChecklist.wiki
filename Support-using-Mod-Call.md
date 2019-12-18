@@ -6,7 +6,7 @@ All Mod.Call listed are expected to be used before Mod.AddRecipes, which means y
 Some patterns have optional parameters, notated with `[parameter]`.
 
 ## Current
-These `Mod.Call` patterns are from v0.3 update.
+These `Mod.Call` patterns are from v1.0 update.
 ### AddBoss
 `"AddBoss", float progression, int/List<int> BossNPCIDs, Mod mod, string bossName, Func<bool> downedBoss, int/List<int> SpawnItemIDs, int/List<int> CollectionItemIDs, int/List<int> LootItemIDs, [string spawnInfo], [string despawnMessage], [string texture], [string overrideHeadIconTexture], [Func<bool> bossAvailable]`
 Adds a Boss to the listing. Read below for specifics on the parameters.
