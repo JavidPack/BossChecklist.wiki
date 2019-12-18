@@ -140,4 +140,35 @@ public override void PostSetupContent() {
 }
 ```
 ### Localization Example
-TODO - Example of .lang files for regular boss name and custom boss name, and examples of despawn and spawn messages.
+If you are localizing boss names and spawn info, you should use localization keys. Never retrieve translations yourself in your `Mod.Call` code, it will break BossChecklist for your users. Here is a complete example of that approach:
+
+`Mod.Load` code:
+```cs
+Mod Translation text = CreateTranslation("BossSpawnInfo.Abomination");
+text.SetDefault("Use a [i:" + ModContent.ItemType<Items.Abomination.FoulOrb>() + "] in the underworld after Plantera has been defeated");
+text.AddTranslation(GameCulture.Chinese, "???");
+AddTranslation(text);
+```
+
+`ModNPC.SetStaticDefaults` code:
+```cs
+public override void SetStaticDefaults() {
+	DisplayName.SetDefault("The Abomination");
+	DisplayName.AddTranslation(GameCulture.Chinese, "The Abomination in Chinese");
+```
+Using .lang files is also an option, but passing in the spawn item into the spawn info translation is a little more complex that way.
+
+`Mod.PostSetupContent` code:
+```cs
+bossChecklist.Call(
+	"AddBoss",
+	10.5f,
+	ModContent.NPCType<NPCs.Abomination.Abomination>(),
+	this, // Mod
+	"$Mods.ExampleMod.NPCName.Abomination",
+	(Func<bool>)(() => ExampleWorld.downedAbomination),
+	ModContent.ItemType<Items.Abomination.FoulOrb>(),
+	new List<int> { ModContent.ItemType<Items.Armor.AbominationMask>(), ModContent.ItemType<Items.Placeable.AbominationTrophy>() },
+	new List<int> { ModContent.ItemType<Items.Abomination.SixColorShield>(), ModContent.ItemType<Items.Abomination.MoltenDrill>() },
+	"$Mods.ExampleMod.BossSpawnInfo.Abomination");
+```
