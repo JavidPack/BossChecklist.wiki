@@ -135,7 +135,6 @@ public override void PostSetupContent() {
 			"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossTexture",
 			"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossHeadAlt",
 			(Func<bool>)(() => WorldGen.crimson));
-		}
 		// Additional bosses here
 	}
 }
