@@ -115,23 +115,29 @@ One thing to note is that BossChecklist needs a language-agnostic identifier for
 Yet to be implemented.
 
 # Examples
-Here is a completed example of how to get your boss in the boss log:
+Here is a complete example of how to get your boss in the boss log:
 ```cs
-bossTracker.AddBoss(
-	"AddBoss",
-	1.5f,
-	ModContent.NPCType<NPCs.WolfBoss>(),
-	this, // Mod
-	"Big Bad Wolf",
-	(Func<bool>)(() => ModdedWorld.downedWolfBoss),
-	ModContent.ItemType<Items.WolfSpawner>(),
-	new List<int> {ModContent.ItemType<Items.WolfTrophy>(), ModContent.ItemType<Items.WolfMask>()},
-	new List<int> {ModContent.ItemType<Items.WolfItem>(), ModContent.ItemType<Items.WolfItem2>()},
-	"Sometimes spawns at midnight",
-	"Big Bad Wolf has tainted the heros",
-	"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossTexture",
-	"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossHeadAlt",
-	(Func<bool>)(() => WorldGen.crimson)
+public override void PostSetupContent() {
+	Mod bossChecklist = ModLoader.GetMod("BossChecklist");
+	if (bossChecklist != null) {
+		bossChecklist.Call(
+			"AddBoss",
+			1.5f,
+			ModContent.NPCType<NPCs.WolfBoss>(),
+			this, // Mod
+			"Big Bad Wolf",
+			(Func<bool>)(() => ModdedWorld.downedWolfBoss),
+			ModContent.ItemType<Items.WolfSpawner>(),
+			new List<int> {ModContent.ItemType<Items.WolfTrophy>(), ModContent.ItemType<Items.WolfMask>()},
+			new List<int> {ModContent.ItemType<Items.WolfItem>(), ModContent.ItemType<Items.WolfItem2>()},
+			"Sometimes spawns at midnight",
+			"Big Bad Wolf has tainted the heros",
+			"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossTexture",
+			"ShepherdMod/NPCs/Bosses/WolfBoss/WolfBossHeadAlt",
+			(Func<bool>)(() => WorldGen.crimson));
+		}
+		// Additional bosses here
+	}
 }
 ```
 ### Localization Example
