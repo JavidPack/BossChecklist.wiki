@@ -29,7 +29,7 @@ Adds the provided items to the list of spawn items for the specified boss.
 `"AddToEventNPCs", string modName*, string bossName, List<int> npcIDs`    
 Adds the provided npcs to the displayed npcs for the specified event.
 
-*If adding to vanilla Terraria, use the string "Terraria".
+***If adding to vanilla Terraria, use the string "Terraria".**
 
 ## Obsolete 
 These `Mod.Call` patterns are from v0.2.1 and earlier and should be avoided. You should update to the newer patterns to support more features of BossChecklist, your users will appreciate it. If you are updating to newer patterns, you can consult these to see how arguments match up. Take note that the order of arguments differs for the updated version of these patterns.
