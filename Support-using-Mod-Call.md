@@ -93,7 +93,7 @@ Any items that spawn your boss will go into this next argument. Similar to Boss 
 A list of items will be represented as collectibles. Examples include Trophies, Masks, and Music Boxes. Feel free to add any special item that all your bosses have their own version of.
 
 ## 9.) Loot - `int` or `List<int>`
-A list of items will be represented as loot. Anything that can be dropped from your boss should be included in this list. DO NOT include any items from the collection.
+A list of items will be represented as loot. Anything that can be dropped from your boss should be included in this list. DO NOT include any items from the collection. The Treasure Bag should be supplied here as well.
 
 ## 10.) Spawn Info _(optional)_ - `string`
 You may want to provide additional info to how your boss naturally spawns or the conditions that have to be met in order to fight it. Don't be afraid to make it long and descriptive. This can be a localization key if you support multiple languages. Feel free to use the chat tags system for color and items: [Chat Tags](http://terraria.gamepedia.com/Chat#Tags)
