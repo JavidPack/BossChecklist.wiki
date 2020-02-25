@@ -174,3 +174,5 @@ bossChecklist.Call(
 	new List<int> { ModContent.ItemType<Items.Abomination.SixColorShield>(), ModContent.ItemType<Items.Abomination.MoltenDrill>() },
 	"$Mods.ExampleMod.BossSpawnInfo.Abomination");
 ```
+
+If you have some trouble, you may find answers in our [FAQs](https://github.com/JavidPack/BossChecklist/wiki#faqs-for-mod-developers)
