@@ -1,3 +1,7 @@
+For full explanation on adding your boss, refer to the [Support using Mod Call](https://github.com/JavidPack/BossChecklist/wiki/Support-using-Mod-Call) guide.
+
+# FAQs for Mod Developers
+
 ### I'm trying to add loot to another mod's boss, but it's not showing up
 Make sure you are using the mod's internal name and internal NPC name. You can check a mods internal mod/NPC name by using the `Show Internal Names` DEBUG config for the boss log.
 
