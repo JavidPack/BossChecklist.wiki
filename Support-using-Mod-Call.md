@@ -175,4 +175,5 @@ bossChecklist.Call(
 	"$Mods.ExampleMod.BossSpawnInfo.Abomination");
 ```
 
-If you have some trouble, you may find answers in our [FAQs](https://github.com/JavidPack/BossChecklist/wiki#faqs-for-mod-developers)
+### If you are still having some trouble
+Check out our [FAQs](https://github.com/JavidPack/BossChecklist/wiki#faqs-for-mod-developers) or asks us on the [forums](https://forums.terraria.org/index.php?threads/boss-checklist-in-game-progression-checklist.50668/) or on [Discord](https://discord.gg/rJ2DpNY)!
