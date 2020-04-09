@@ -29,6 +29,10 @@ Adds the provided items to the list of spawn items for the specified boss.
 `"AddToEventNPCs", string modName*, string bossName, List<int> npcIDs`    
 Adds the provided npcs to the displayed npcs for the specified event.
 
+### GetBossInfoDictionary
+`"GetBossInfoDictionary", Mod mod, "1.1"`
+Returns a Dictionary that can be used to query various data about all registered bosses. See [BossChecklistIntegrationExample.cs](https://github.com/JavidPack/BossChecklist/blob/master/BossChecklistIntegrationExample.cs) for more information.
+
 ***If adding to vanilla Terraria, use the string "Terraria".**
 
 ## Obsolete 
