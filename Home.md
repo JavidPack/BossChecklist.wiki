@@ -1,4 +1,4 @@
-For full explanation on adding your boss, refer to the [Support using Mod Call](https://github.com/JavidPack/BossChecklist/wiki/Support-using-Mod-Call) guide.
+For full explanation on adding your boss, refer to the [[1.4] Boss Log Entry Mod Call](https://github.com/JavidPack/BossChecklist/wiki/%5B1.4%5D-Boss-Log-Entry-Mod-Call) guide.
 
 # FAQs for Mod Developers
 
