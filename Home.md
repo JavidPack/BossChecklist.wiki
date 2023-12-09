@@ -20,7 +20,7 @@ BossChecklist offers auto-localization for your submissions Boss Log content. Te
 Each entry added to the Boss Log generates an entry key. Entry keys are what is needed to submit any cross-mod content to the Boss Log. If you need to have access to an entry key, turn on this config. When enabled, each entry page will add a key icon button found underneath the entry name and mod. Hovering over the icon button will display the entry key. You can also click the icon button to copy the entry key it to your clipboard. However, it is a known issue that the clipboard data in-game and on text editor programs somewhat conflict and might not as intended due to limitations.
 
 ### Access Progression Values
-Entries are ordered by their progression. If you need to figure out where to place your entry based on other entries, you can enable this config to display the all progression values. The values appear on each entry page next to the entry name, as well as on the table of contents when hovering over an entry.For vanilla entries you can also reference this [wiki page](https://github.com/JavidPack/BossChecklist/wiki/Boss-Progression-Values).
+Entries are ordered by their progression. If you need to figure out where to place your entry based on other entries, you can enable this config to display the all progression values. The values appear on each entry page next to the entry name, as well as on the table of contents when hovering over an entry. For vanilla entries you can also reference this [wiki page](https://github.com/JavidPack/BossChecklist/wiki/Boss-Progression-Values).
 
 ### Show Auto-Detected Collectible Types
 When you set up your entry's collectible list, BossChecklist will automatically categorize the items. *more later...*
