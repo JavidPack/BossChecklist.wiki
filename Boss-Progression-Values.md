@@ -66,6 +66,6 @@ Moonlord = 18f;
 ```
 
 ## Modded Boss Values
-If you need the progression value of a modded boss, open BossChecklist's debug configs and turn on 'Access Progression Values' under the Mod Developer Tools section. When its on, you'll be able to go see the progression value of the boss you hover over in the Table of Contents and on each individual boss's page.
+If you need the progression value of a modded boss, open BossChecklist's Boss Log Customization configs and turn on 'Access Progression Values' found under the 'Debug Tools for Mod Developers' section. When its on, you'll be able to go see the progression value of the boss you hover over in the Table of Contents and on each individual boss's page.
 
-![image](https://user-images.githubusercontent.com/36808587/178116782-76c42c9d-8722-4c47-967a-6c0dce03166e.png)
+![accessprogressionvalues](https://github.com/JavidPack/BossChecklist/assets/36808587/ba222c11-c7d4-4157-a6a9-1c16d2315340)
