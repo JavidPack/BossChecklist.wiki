@@ -3,7 +3,7 @@ Bosses in the checklist should be ordered with player progression in mind. The v
 
 `Boss Progression Values were last update on v1.4.0` 
 
-When values change, it will be noted in the client.log when the game is loaded. Wiki will try to be maintained, but the [BossTracker source](https://github.com/JavidPack/BossChecklist/blob/7f3c1b90b3acc925bbb982956a616dd034a8da47/BossTracker.cs#L16) is always up to date.
+When values change, it will be noted in the client.log when the game is loaded. The wiki will try to be maintained, but the [BossTracker source](https://github.com/JavidPack/BossChecklist/blob/7f3c1b90b3acc925bbb982956a616dd034a8da47/BossTracker.cs#L16) is always up to date.
 
 ## Bosses
 ```
@@ -70,4 +70,4 @@ Moonlord = 18f;
 ```
 
 ## Modded Boss Values
-If you need the progression value of a modded boss, open BossChecklist's Boss Log Customization configs and turn on 'Access Progression Values' found under the [Debug Tools for Mod Developers](https://github.com/JavidPack/BossChecklist/wiki#access-progression-values) section. When its on, you'll be able to go see the progression value of the boss you hover over in the Table of Contents and on each individual boss's page.
+If you need the progression value of a modded boss, open BossChecklist's Boss Log Customization configs and turn on 'Access Progression Values' found under the [Debug Tools for Mod Developers](https://github.com/JavidPack/BossChecklist/wiki#access-progression-values) section. When its on, you'll be able to go see the progression value of the entry you hover over in the Table of Contents and on each individual entry page.
