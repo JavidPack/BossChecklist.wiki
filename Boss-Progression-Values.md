@@ -1,6 +1,8 @@
 # What is this?
 Bosses in the checklist should be ordered with player progression in mind. The vanilla values are setup by BossChecklist and are based off of information gathered from the wiki with minor tweaks from other mod developer opinions. Use these values to determine where your boss should be located within this list. Please note these values are subject to change in the event new bosses/mini-bosses/events get added to the game, so keep an eye out each update for changes.
 
+`Boss Progression Values were last update on v1.4.0`
+
 ## Bosses
 ```
 KingSlime = 1f;
