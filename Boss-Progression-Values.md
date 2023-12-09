@@ -1,7 +1,9 @@
 # What is this?
 Bosses in the checklist should be ordered with player progression in mind. The vanilla values are setup by BossChecklist and are based off of information gathered from the wiki with minor tweaks from other mod developer opinions. Use these values to determine where your boss should be located within this list. Please note these values are subject to change in the event new bosses/mini-bosses/events get added to the game, so keep an eye out each update for changes.
 
-`Boss Progression Values were last update on v1.4.0`
+`Boss Progression Values were last update on v1.4.0` 
+
+When values change, it will be noted in the client.log when the game is loaded. Wiki will try to be maintained, but the [BossTracker source](https://github.com/JavidPack/BossChecklist/blob/7f3c1b90b3acc925bbb982956a616dd034a8da47/BossTracker.cs#L16) is always up to date.
 
 ## Bosses
 ```
